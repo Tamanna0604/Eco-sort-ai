@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcosortAi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Ecosort  Ai </h1>
+
+        <p> smart waste sorting with Artificial Intelligence.</p>
+
+        <div class="upload-box">
+            <h2> Upload Waste image </h2>
+            <p> Select a photo to identify the type of waste.</p>
+            <input type="file" id="wasteImage"
+            accept="image/*">
+
+            <button id="scanBtn"
+                type="button"> Scan Waste </button>
+                <div id="disposal-guidance"> </div>
+        </div>
+        <img  id="preview" style="display: none;
+        max-width:300px;">
+
+        <div id="result">
+            your result will appear here.
+        </div>
+    </div>
+
+    <!-- NEW: AI model libraries (must come BEFORE scripts.js) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet@2.1.1/dist/mobilenet.min.js" defer></script>
+
+    <script src="scripts.js" defer> </script>
+</body>
+</html>
